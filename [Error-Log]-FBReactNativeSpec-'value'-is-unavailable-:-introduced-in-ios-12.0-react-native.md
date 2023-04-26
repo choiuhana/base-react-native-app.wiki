@@ -10,3 +10,6 @@
 5. Clean project and rebuild: Product > Clean Build Folder, Product > Build
 
 ![image](https://user-images.githubusercontent.com/83798502/234444045-9ebdc7e5-4937-4906-85f5-c272dd114dc0.png)
+
+## Source
+https://stackoverflow.com/questions/72729591/fbreactnativespec-h-error-after-upgrading-from-0-68-x-to-0-69-0/75915794#75915794
