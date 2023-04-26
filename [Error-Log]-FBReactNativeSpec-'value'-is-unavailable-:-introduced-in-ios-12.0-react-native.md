@@ -8,4 +8,5 @@
 3. Set the window to Build Settings
 4. Under Deployment, set iOS Deployment Target to 12.4
 5. Clean project and rebuild: Product > Clean Build Folder, Product > Build
+
 ![image](https://user-images.githubusercontent.com/83798502/234444045-9ebdc7e5-4937-4906-85f5-c272dd114dc0.png)
