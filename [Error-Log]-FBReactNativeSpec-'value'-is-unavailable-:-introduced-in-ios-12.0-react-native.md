@@ -13,3 +13,7 @@
 
 ## Source
 https://stackoverflow.com/questions/72729591/fbreactnativespec-h-error-after-upgrading-from-0-68-x-to-0-69-0/75915794#75915794
+
+## Solution 2
+Podfile edit
+https://github.com/travis-mark/lrn/commit/015854716feadd61a904d5a603b027426472f863
